@@ -13,9 +13,15 @@
 
 ### 现在
 
-- 🔨 正在做第一个开源项目，做完再挂出来
-- 📝 打算把踩过的坑写成文档，而不是留在本地硬盘
+- 🔨 在维护 [**GitHub Trending 中文榜**](https://github.com/dzkjdxzsxy-zzf/trending-daily) — 每天自动抓当日热门项目，结构化存档
+- 📝 正在把本地踩过的坑整理成可复用的文档
 - 🤝 想认识在做工具、做 AI 应用的人
+
+### 项目
+
+| 项目 | 说明 | |
+| :--- | :--- | :--: |
+| [**trending-daily**](https://github.com/dzkjdxzsxy-zzf/trending-daily) | 每天 UTC 00:30 自动抓取 GitHub Trending 日榜，中文渲染 + JSON 存档，无需人工干预 | ![stars](https://img.shields.io/github/stars/dzkjdxzsxy-zzf/trending-daily?style=flat-square&color=58a6ff) |
 
 ---
 
